@@ -108,6 +108,7 @@ Nach Bestückung und mit PowerBoard + CM4 angesteckt (Slots leer):
 - [Schaltplan]({{ site.data.project.name }}-schematic.pdf)
 - [BOM]({{ site.data.project.name }}-bom.html)
 - [iBOM]({{ site.data.project.name }}-ibom.html)
+- [STEP (3D)]({{ site.data.project.name }}-3D.step)
 - [JLCPCB fabrication & stencil](JLCPCB/{{ site.data.project.name }}-_JLCPCB_compress.zip)
 - [JLCPCB Bom](JLCPCB/{{ site.data.project.name }}_bom_jlc.csv)
 - [JLCPCB Pick&Place](JLCPCB/{{ site.data.project.name }}_cpl_jlc.csv)
